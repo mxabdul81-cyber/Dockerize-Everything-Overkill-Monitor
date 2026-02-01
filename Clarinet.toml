@@ -5,9 +5,11 @@ authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
-# epoch = "latest"
+[contracts.dockerfile-layer-count-absurdity-metric]
+path = "contracts/dockerfile-layer-count-absurdity-metric.clar"
+
+[contracts.localhost-port-exhaustion-predictor]
+path = "contracts/localhost-port-exhaustion-predictor.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
